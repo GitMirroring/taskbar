@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   GNOME Shell Extension TaskBar
-  Copyright (C) 2013-2017 zpydr
+  Copyright (C) 2013-2018 zpydr
 
-  Version 54
+  Version 57
 
   This program is free software: you can redistribute it and/or modify
   it under the terms of the GNU General Public License as published by
@@ -24,17 +24,16 @@
     <enum id="org.gnome.shell.extensions.TaskBar.sort-tasks-style">
         <value value="0" nick="off"/>
         <value value="1" nick="sort"/>
-        <value value="2" nick="workspace"/>
+	<value value="2" nick="sortworkspace"/>
+        <value value="3" nick="group"/>
+        <value value="4" nick="groupworkspace"/>
     </enum>
-    <enum id="org.gnome.shell.extensions.TaskBar.task-menu-style">
-        <value value="0" nick="off"/>
-        <value value="1" nick="middle"/>
-        <value value="2" nick="right"/>
-    </enum>
-    <enum id="org.gnome.shell.extensions.TaskBar.close-button-style">
-        <value value="0" nick="off"/>
-        <value value="1" nick="middle"/>
-        <value value="2" nick="right"/>
+    <enum id="org.gnome.shell.extensions.TaskBar.tasks-clicks-style">
+        <value value="0" nick="none"/>
+        <value value="1" nick="minmax"/>
+        <value value="2" nick="openmenu"/>
+        <value value="3" nick="close"/>
+        <value value="4" nick="new_instance"/>
     </enum>
     <enum id="org.gnome.shell.extensions.TaskBar.scroll-tasks-style">
         <value value="0" nick="off"/>
@@ -235,20 +234,25 @@
             <summary>Sort Tasks by Application</summary>
             <description/>
         </key>
-	<key name="task-menu" enum="org.gnome.shell.extensions.TaskBar.task-menu-style">
-            <default>'right'</default>
-            <summary>Middle/Right Click to Show Tasks Menu</summary>
+        <key name="tasks-left-click" enum="org.gnome.shell.extensions.TaskBar.tasks-clicks-style">
+            <default>'minmax'</default>
+            <summary>Left Click Action</summary>
+            <description/>
+        </key>
+        <key name="tasks-middle-click" enum="org.gnome.shell.extensions.TaskBar.tasks-clicks-style">
+            <default>'none'</default>
+            <summary>Middle Click Action</summary>
+            <description/>
+        </key>
+        <key name="tasks-right-click" enum="org.gnome.shell.extensions.TaskBar.tasks-clicks-style">
+            <default>'openmenu'</default>
+            <summary>Right Click Action</summary>
             <description/>
         </key>
         <key name="tasks-container-width-new" type="i">
             <range min="0" max="100"/>
             <default>0</default>
             <summary>Tasks Container Width</summary>
-            <description/>
-        </key>
-        <key name="close-button" enum="org.gnome.shell.extensions.TaskBar.close-button-style">
-            <default>'off'</default>
-            <summary>Middle/Right Click to Close Task</summary>
             <description/>
         </key>
         <key name="scroll-tasks" enum="org.gnome.shell.extensions.TaskBar.scroll-tasks-style">
@@ -640,6 +644,12 @@
             <summary>Display Preview Background Color</summary>
             <description/>
         </key>
+        <key name="preview-font-size" type="i">
+            <range min="1" max="96"/>
+            <default>9</default>
+            <summary>Preview Font Size</summary>
+            <description/>
+        </key>
         <key name="preview-label-color" type="s">
             <default>'unset'</default>
             <summary>Preview Label Color</summary>
@@ -685,6 +695,16 @@
             <summary>Position Favorites</summary>
             <description/>
         </key>
+        <key name="export-settings" type="b">
+            <default>false</default>
+            <summary>Export Settings</summary>
+            <description/>
+        </key>
+        <key name="import-settings" type="b">
+            <default>false</default>
+            <summary>Import Settings</summary>
+            <description/>
+        </key>
         <key name="reset-all" type="b">
             <default>false</default>
             <summary>RESET ALL !</summary>
@@ -694,6 +714,18 @@
             <default>false</default>
             <summary>Reset Flag</summary>
             <description/>
+        </key>
+        <key name="key-previous-task" type="as">
+            <default>['']</default>
+	    <summary>Key to access the previous task</summary>
+        </key>
+        <key name="key-next-task" type="as">
+            <default>['']</default>
+	    <summary>Key to access the next task</summary>
+        </key>
+        <key name="key-toggle-desktop" type="as">
+            <default>['']</default>
+	    <summary>Key to toogle the Desktop View</summary>
         </key>
     </schema>
 </schemalist>

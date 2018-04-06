@@ -1,5 +1,5 @@
 GNOME Shell Extension TaskBar 
-Copyright (C) 2013-2017 zpydr
+Copyright (C) 2013-2018 zpydr
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -17,20 +17,19 @@ along with this program. If not, see https://www.gnu.org/licenses/.
 zpydr@openmailbox.org
 
 
-Version 54 for GNOME 3.10 - 3.24
+Version 57 for GNOME 3.10 - 3.28
 
 https://extensions.gnome.org/extension/584/taskbar/
 https://github.com/zpydr/gnome-shell-extension-taskbar/
-https://launchpad.net/gnome-shell-extension-taskbar/
+
+TaskBar Wiki (Installation - Settings - Translation - Troubleshooting)
+https://github.com/zpydr/gnome-shell-extension-taskbar/wiki/
 
 Arch Linux User Repository
 https://aur.archlinux.org/packages/gnome-shell-extension-taskbar/
 
 Debian / Ubuntu PPA Repository
 https://launchpad.net/~zpydr/+archive/gnome-shell-extension-taskbar/
-
-TaskBar Installation Wiki
-https://github.com/zpydr/gnome-shell-extension-taskbar/wiki/TaskBar-Installation/
 
 GNOME Shell Extension TaskBar is free software and released under the GNU General Public License (GPL)
 https://www.gnu.org/licenses/
@@ -49,6 +48,7 @@ Resize panels + adjust icon, label and content sizes
 Top/bottom panel background color + opacity
 Bottom panel tray button - activate the message tray
 Tasks on all workspaces
+Group/sort tasks
 Tasks label
 Tasks application menu
 Close tasks with a right/middle click
@@ -57,17 +57,20 @@ Scroll tasks/workspaces
 Separators
 Thumbnail/label-preview
 Preview color + opacity
+Keybindings
 Color or hide menu buttons
 Disable hot corner
+Export/import settings
 
-Language support:
+Translation:
 Chinese by wsxy162
-Czech by michal-ruzicka
+Czech by Michal Růžička
 French by narzb
 German by jonnius
 Russian by dersteinkauz
 Spanish by Testoriano
 
 Credit to Xes, flubshi, rogst, Baltix, boennhoff, 
-skoslowski, rgeary1, hkskoglund, michal-ruzicka, 
-skochxxl, tuhaihe, to-ba, tobimensch, navarrano
+skoslowski, rgeary1, hkskoglund, Michal Růžička, 
+skochxxl, tuhaihe, to-ba, tobimensch, navarrano, 
+unixfox, jkosecki, Taz8du29, diegosanz
